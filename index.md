@@ -1,10 +1,18 @@
 ## About Me
-Hi! My name is Sreeram Rave and I am currently studying Computer Engineering at the University of Illinois Urbana-Champaign.
+Hi! My name is Sreeram Rave and I am a Computer Engineering graduate from the University of Illinois Urbana-Champaign and a Pre-Silicon Validation Engineer at Qualcomm.
 My interests are Computer Architecture, FPGAs, AI/ML, and Game Development.
 
-[Resume](https://drive.google.com/file/d/1dMH1fuOJVjWF2rjULwasxJjHsdsHMObC/view?usp=drivesdk)
+[Resume (Last Updated November 2026)](https://drive.google.com/file/d/1dMH1fuOJVjWF2rjULwasxJjHsdsHMObC/view?usp=drivesdk)
 
 ## Projects
+
+**<ins>Nettsend: Network-Native HFT Microarchitecture</ins>**
+
+Architected an ultra-low-latency, in-order RISC-V processor on AMD Versal FPGAs, designing custom ISA extensions that make Ethernet a first-class citizen to directly load network byte offsets into CPU registers with a hardware-accelerated market data ingestion path in programmable logic (PL) that physically isolates tick-to-trade execution from standard OS control plane traffic via Network-on-Chip (NoC) partitioning.
+
+**Made Using:** SystemVerilog
+
+[View Here](https://github.com/uiuc-ie421-hft-tech-fall-2026/group_26)
 
 **<ins>2-Wide Out-of-Order RV32IM Processor</ins>**
 
