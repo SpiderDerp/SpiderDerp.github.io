@@ -88,7 +88,7 @@ A controller that can steer and accelerate a car by tilting it.
 
 ## Games
 
-**<ins>Lean60</ins>**
+**<ins>i need to find lean in 60 seconds before i die of cardiac arrest (Lean60)</ins>**
 
 A 60 second 2D platformer made for browsers.
 
